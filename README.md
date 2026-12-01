@@ -20,13 +20,15 @@ I also contribute to [ai-solution-accelerator](https://github.com/vinit-dev-repo
 | AI | Claude API (tool use, structured outputs, streaming), Model Context Protocol (MCP) servers, RAG with BM25 and embeddings, agents with tool calling, evals and LLM judges, prompt-injection guards |
 | Python | Python 3, uv, pytest, PostgreSQL with pgvector |
 | TypeScript | Node.js, Hono, React, Vite, Vitest, Zod, SQLite |
-| Delivery | Docker, GitHub Actions, Playwright |
+| Containers | Docker with multi-stage builds, non-root images and health checks; Docker Compose for the full stack |
+| CI/CD | GitHub Actions pipelines for lint, type checks, tests and builds; an eval gate that fails the build when answer quality drops |
+| Testing | Vitest, Testing Library, pytest, Playwright |
 
 ## What I'm working on next
 
 - Measuring retrieval quality on real questions instead of my own sample documents.
 - Prompt caching, to cut the cost of the repeated part of each request.
-- Live demos for the projects above.
+- Deploying the projects above to the cloud, with the infrastructure defined in code and a deploy step in the pipeline.
 
 ## Get in touch
 
